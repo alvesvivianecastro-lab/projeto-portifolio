@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Minha Página Pessoal</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Viviane Alves</h1>
+</header>
+
+<section class="sobre">
+    <img src="foto.jpg/foto-perfil.jpg" alt="foto de Viviane Alves">
+
+    <div>
+        <h2>Sobre Mim</h2>
+
+        <p>
+            Meu nome é Viviane Alves.
+            Sou estudante de Análise e Desenvolvimento de Sistemas.
+            Gosto de tecnologia, programação e desenvolvimento web.
+        </p>
+    </div>
+</section>
+
+<section>
+    <h2>Contato</h2>
+
+    <form id="formulario">
+
+        <label>Nome:</label>
+        <input type="text" id="nome" required>
+
+        <label>Data:</label>
+        <input type="date" required>
+
+        <label>Idade:</label>
+        <input type="number" min="1" max="120" required>
+
+        <label>Mensagem:</label>
+        <textarea required></textarea>
+
+        <h3>Sexo</h3>
+
+        <input type="radio" name="sexo" required>
+        Feminino
+
+        <input type="radio" name="sexo">
+        Masculino
+
+        <h3>Interesses</h3>
+
+        <input type="checkbox"name="interesse">
+        Programação
+
+        <input type="checkbox"name="interesse">
+        Tecnologia
+
+        <h3>Curso</h3>
+
+        <select required>
+            <option value="">Selecione</option>
+            <option>ADS</option>
+            <option>Informática</option>
+            <option>Redes</option>
+        </select>
+
+        <button type="submit">
+            Enviar
+        </button>
+
+    </form>
+</section>
+
+<section>
+    <h2>Aplicação Educativa</h2>
+
+    <a href="app-educativa/quiz/index.html">
+        Acessar Aplicação
+    </a>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>

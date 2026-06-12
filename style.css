@@ -1,0 +1,70 @@
+body{
+    font-family: Arial;
+    margin:0;
+    padding:0;
+}
+
+header{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+.sobre{
+    display:flex;
+    padding:20px;
+    gap:20px;
+}
+
+img{
+    width:200px;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+    padding:20px;
+}
+
+input,
+textarea,
+select{
+    margin-bottom:10px;
+    padding:10px;
+}
+
+button{
+    padding:10px;
+}
+/* Computador */
+@media (min-width:1024px){
+
+    .sobre{
+        flex-direction:row;
+    }
+
+}
+
+/* Tablet */
+@media (max-width:1023px){
+
+    .sobre{
+        flex-direction:column;
+        align-items:center;
+    }
+
+}
+
+/* Celular */
+@media (max-width:600px){
+
+    body{
+        font-size:14px;
+    }
+
+    img{
+        width:150px;
+    }
+
+}
